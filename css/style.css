@@ -1,0 +1,28 @@
+body{
+    background-color: rgba(34,34,235,0.898);
+    color: #fff;
+} 
+
+nav{
+    background-color: rgb(18, 16, 20);
+    padding: 25px;
+    font-size: 30px;
+    margin: -7px;
+}
+ul{
+    list-style: none;
+    color: #fff;
+    display: flex;
+    justify-content: space-around;
+
+    .main{
+        color: black;
+        font-size: 20px;
+        text-align: center;
+        height: 80px;
+        background-image: url("../image2.webp");
+        background-repeat: no-repeat;
+        background-size: cover;
+        margin-bottom: -70px;
+        padding-top: 1%;
+}
